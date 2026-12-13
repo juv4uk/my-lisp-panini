@@ -1,3 +1,22 @@
+<!-- vyshnia-logo -->
+<div align="center"><pre>
+           ,-.
+          /  ,'
+         /  /
+     .--'.-'
+    /  .  \
+   |  ' .  |
+    \     /
+     `---'
+ .-~~~~~~~~~~~~~~~~~-.
+( ~  ~  ~  ~  ~  ~  ~ )
+ `-.__.-~~-.__.-~~-.__.-'
+  | *  .  *  .  *  .  * |
+  |=====================|
+  | .  *  .  *  .  *  . |
+  |_____________________|
+</pre></div>
+
 # my-lisp-panini
 
 **A formal foundation before a hypothesis · Формальний фундамент перед гіпотезою · Ein formales Fundament vor einer Hypothese**
