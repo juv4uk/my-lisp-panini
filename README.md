@@ -113,7 +113,11 @@ Stabilisierung dieses Fundaments.
   аудити джерел і гіпотез · Quellen- und Hypothesenaudits;
 - [panini/examples/derivations/](panini/examples/derivations) — traced examples ·
   простежені приклади · nachvollzogene Beispiele;
-- [panini/specs/](panini/specs) — specifications · специфікації · Spezifikationen.
+- [panini/specs/](panini/specs) — specifications · специфікації · Spezifikationen;
+- [panini/machine/](panini/machine) — working machine model: phonology, sandhi, rules, paradigms, derivations with a trace ·
+  діюча модель машини: звуки, sandhi, правила, парадигми, виведення зі слідом кроків ·
+  lauffähiges Maschinenmodell: Phonologie, Sandhi, Regeln, Paradigmen, Ableitungen mit Spur
+  ([перевірка · check · Prüfung](.github/workflows/machine-gate.yml)).
 
 Agents connect through WSL2 and use the declared Guix environment for project
 commands; the exact swarm procedure is in
