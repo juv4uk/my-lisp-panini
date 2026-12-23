@@ -42,8 +42,8 @@ The owner may close the implementation task only after recording all of:
 
 ### Ownership boundary
 
-Panini-2 owns this contract and independent verification. Panini-1 / the
-Antigravity machine maintainer owns edits under `panini/machine/`. my-lisp owns
+Panini-2 looks after this contract and independent verification. Panini-1, the
+machine maintainer, handles edits under `panini/machine/`. my-lisp owns
 any change to the language surface. No side may infer approval to change the
 other side from this document.
 
@@ -90,8 +90,8 @@ Panini-machine.
 
 ### Межа відповідальності
 
-Panini-2 відповідає за цей контракт та незалежну перевірку. Panini-1 /
-Antigravity-власник machine відповідає за зміни в `panini/machine/`. my-liss
+Panini-2 відповідає за цей контракт та незалежну перевірку. Panini-1
+відповідає за зміни в `panini/machine/`. my-liss
 відповідає за зміни мовної поверхні. Цей документ не дає жодній стороні
 дозволу змінювати частину іншої.
 
@@ -129,5 +129,5 @@ provenienz im Handoff.
 
 ### Verantwortungsgrenze
 
-Panini-2 pflegt Vertrag und unabhängige Prüfung. Panini-1 / Antigravity pflegt
+Panini-2 pflegt Vertrag und unabhängige Prüfung. Panini-1 pflegt
 `panini/machine/`; my-lisp pflegt seine Sprachoberfläche.

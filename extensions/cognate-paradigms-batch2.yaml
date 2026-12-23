@@ -14,7 +14,7 @@
 meta:
   version: "0.1"
   created: "2026-08-23"
-  author: "Сакші (ox-alpha)"
+  author: "AHAPXICT"
   karaka_matrix: "extensions/karaka-uk-cases.yaml"
   method: "POS-appropriate: nouns get direct kāraka; modifiers inherit from head"
 
