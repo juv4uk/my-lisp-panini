@@ -1,5 +1,5 @@
 # CANDIDATES for a future pratyahara-exhaustive v0.2 (#18). NOT a fixture: v0.1 is unchanged.
-# Not authoritative; nothing here settles the open hR semantics (decision: sdvova).
+# Not authoritative; nothing here settles the open hR semantics (decision: AHAPXICT).
 #
 # Provenance of `expected_stream`:
 #   (a) the 14 sutras in pratyahara-exhaustive-v0.1.yaml (siva_sutras block), and
@@ -102,4 +102,4 @@ comparison_summary:
 
 notes:
   - "aN-second: occurrence-resolution.yaml says the second-R use of aN is an exception 'in rule 8.3.32 (aRudit...)'. In panini/registry/sutras.lisp 8.3.32 = Namo hrasvAdaci NamuRnityam (no aN pratyahara in its Kasika text, KASIKA-8.3.32.yaml); the quoted 'aRudit' is sutra 1.1.69. So the yaml's rule number looks wrong or refers to something else. Case kept because the second-R sequence itself is derived from the sutra path; the tradition-side citation is UNVERIFIED. Not verified further."
-  - "Nothing here touches later-h-is-not-initial-h-for-hR; that semantics is an open decision for sdvova."
+  - "Nothing here touches later-h-is-not-initial-h-for-hR; that semantics is an open decision for AHAPXICT."
