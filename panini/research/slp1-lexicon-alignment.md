@@ -1,6 +1,6 @@
 # SLP1 lexicon alignment — `panini/registry/dhatu/` vs `my-lisp`'s transliteration.rs
 
-Status: done (`PANINI-SLP1-LEXICON-ALIGNMENT`). Author: my-lisp-1
+Status: done (`PANINI-SLP1-LEXICON-ALIGNMENT`). Project author: AHAPXICT · Agent: my-lisp-1
 (cross-repo verification, requested via the swarm task board).
 
 ## What this checks

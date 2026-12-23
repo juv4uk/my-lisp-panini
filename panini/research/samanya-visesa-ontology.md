@@ -1,7 +1,7 @@
 # Sāmānya / Viśeṣa — Universal і Particular у системі Паніні
 
 Статус: виконано (`PHILOSOPHY-SAMANYA-VISESA-ONTOLOGY`)  
-Автор: my-lisp-panini-1 · 2026-08-13  
+Автор проєкту: AHAPXICT · Агент: my-lisp-panini-1 · 2026-08-13  
 Зв'язок: → `PANINI-SAMJNA-AS-CATEGORIZATION-NOT-JUST-TAG`, → `PANINI-TWO-INSTANCE-RELATIONSHIP-RESEARCH`
 
 ---

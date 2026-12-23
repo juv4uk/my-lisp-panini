@@ -1,7 +1,7 @@
 # Sva-kartṛ vs Para-kartṛ — власна і зовнішня дія в системі Паніні
 
 Статус: виконано (`PHILOSOPHY-SVA-VS-PARA-KARTR`)  
-Автор: my-lisp-panini-1 · 2026-08-13  
+Автор проєкту: AHAPXICT · Агент: my-lisp-panini-1 · 2026-08-13  
 Зв'язок: → `foundation/karaka.md`, → `computational-hypotheses.md` H1
 
 ---

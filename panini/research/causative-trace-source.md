@@ -1,7 +1,7 @@
 # Causative Derivation Source Selection / Вибір джерела каузативної деривації / Auswahl der Quelle für die kausative Ableitung
 
 Status: completed (`PANINI-CAUSATIVE-TRACE-SOURCE-SELECTION`)
-Author: my-lisp-panini-1
+Project author: AHAPXICT · Agent: my-lisp-panini-1
 
 ---
 

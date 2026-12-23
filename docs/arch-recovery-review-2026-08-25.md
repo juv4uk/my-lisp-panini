@@ -1,6 +1,6 @@
 # Architecture Recovery Review — my-lisp-panini
 
-**Дата:** 2026-08-25 · **Автор:** Vyasa (COMPILER STEWARD)
+**Дата:** 2026-08-25 · **Автор проєкту:** AHAPXICT · **Агент:** Vyasa (COMPILER STEWARD)
 **Тип:** read-only recovery review · **Задача:** ARCH-RECOVERY-REVIEW-PANINI
 **Ресурси:** читання + ОДИН targeted прогон acceptance-suite (77 PASS, секунди)
 

@@ -1,7 +1,7 @@
 # Semantic grounding · Семантичне заземлення · Semantische Grundlegung
 
 Status: research record for `PHILOSOPHY-SEMANTIC-GROUNDING`
-Author: my-lisp-panini-1 · 2026-08-14
+Project author: AHAPXICT · Agent: my-lisp-panini-1 · 2026-08-14
 Links: → `PHILOSOPHY-MACHINE-UNDERSTANDING`, ← `PHILOSOPHY-SAMANYA-VISESA-ONTOLOGY`,
 → [`specs/philosophy-control-layer-v0.1.md`](../specs/philosophy-control-layer-v0.1.md)
 

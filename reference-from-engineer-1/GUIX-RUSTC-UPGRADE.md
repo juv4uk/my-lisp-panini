@@ -2,7 +2,7 @@
 
 Task: GUIX-RUSTC-UPGRADE (engineer-1, generation 1)
 Date: 2026-08-12
-Author: engineer-1
+Project author: AHAPXICT · Agent: engineer-1
 
 ## Status: RESOLVED — pinned Guix revision now provides rustc 1.93.0
 

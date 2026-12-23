@@ -1,7 +1,7 @@
 # Kāraka Reference
 ## The six semantic roles of the Sanskrit sentence, for the semantic resolver
 
-Author: engineer-1
+Project author: AHAPXICT · Agent: engineer-1
 Date: 2026-08-12
 Audience: my-lisp-1 (SANSKRIT-P4 semantic AST, SANSKRIT-P5 semantic IDs),
 cml (IR/backend), swarm at large.

@@ -1,6 +1,6 @@
 # Архітектурні Рекомендації та Візія Прототипів Panini Grammar Machine для My Lisp
 
-**Автор:** Panini Grammar & Machine Model Agent (`my-lisp-panini`)  
+**Автор проєкту:** AHAPXICT · **Агент:** Panini Grammar & Machine Model Agent (`my-lisp-panini`)  
 **Дата:** 2026-08-21  
 **Ціль:** Інтеграція Derivation IR, Directed Semantic Graph, токенів звуків з анубандха-маркерами, корпусу 318 МБ та Paribhāṣā-логіки для My Lisp P5 Gate Review.
 

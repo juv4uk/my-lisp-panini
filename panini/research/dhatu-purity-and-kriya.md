@@ -1,7 +1,7 @@
 # Purity of Dhātu and Kriyā / Чистота Dhātu та Kriyā / Reinheit von Dhātu und Kriyā
 
 Status: completed (`PHILOSOPHY-DHATU-PURITY-AND-KRIYA`)
-Author: my-lisp-panini-1
+Project author: AHAPXICT · Agent: my-lisp-panini-1
 
 ---
 

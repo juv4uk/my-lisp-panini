@@ -1,7 +1,7 @@
 # vipratiṣedha як fallback, а не головний механізм
 
 Статус: виконано (`PANINI-VIPRATISEDA-AS-FALLBACK-VERIFICATION`)  
-Автор: my-lisp-panini-1 · 2026-08-13  
+Автор проєкту: AHAPXICT · Агент: my-lisp-panini-1 · 2026-08-13  
 Зв'язок: → `meta.my` `resolve-conflict`, → `paribhasha.md`, → `hypothesis-ledger.md` H5
 
 ---

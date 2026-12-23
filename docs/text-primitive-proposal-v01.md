@@ -2,7 +2,7 @@
 
 Status: DRAFT — pending COMPILER STEWARD review (vyasa)
 Motivation: fpga-lisp@6c2e024 benchmark (recursive text traversal = bottleneck)
-Author: sakshi · 2026-08-24
+Project author: AHAPXICT · Agent: sakshi · 2026-08-24
 
 ## Context
 

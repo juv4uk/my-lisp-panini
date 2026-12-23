@@ -1,7 +1,7 @@
 # Audit of Metalanguage Boundaries / Аудит меж метамови / Prüfung der Metasprachengrenzen
 
 Status: completed (`PANINI-PHILOSOPHER-METALANGUAGE-BOUNDARIES`)
-Author: my-lisp-panini-1
+Project author: AHAPXICT · Agent: my-lisp-panini-1
 Related: `ontology.md`, `samjna.md`, `rules.my`
 
 ---

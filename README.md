@@ -19,6 +19,8 @@
 
 # my-lisp-panini
 
+**Автор · Author:** [AHAPXICT](https://github.com/juv4uk)
+
 **A formal foundation before a hypothesis · Формальний фундамент перед гіпотезою · Ein formales Fundament vor einer Hypothese**
 
 [English](#english) · [Українська](#українська) · [Deutsch](#deutsch)
@@ -142,6 +144,10 @@ vendored third-party material are not translated. See
 
 
 ## Ліцензія та походження
+
+**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+
+**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
 Оригінальний авторський внесок цього репозиторію, на який автор має права, — під **ВОЛЬНОСТЯМИ** ([LICENSE](LICENSE)). Чужі матеріали — upstream-код, форки, vendor, submodule, SDK, бібліотеки, залежності, дані, моделі, медіа та інші запозичення — зберігають власні ліцензії, copyright, attribution і NOTICE. Кореневий LICENSE не перелицензовує автоматично все дерево.
 

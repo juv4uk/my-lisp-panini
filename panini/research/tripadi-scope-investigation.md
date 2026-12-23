@@ -1,7 +1,7 @@
 # Scope of Tripādī / Область дії Tripādī / Geltungsbereich von Tripādī
 
 Статус: виконано (`PANINI-TRIPADI-SCOPE-INVESTIGATION`)
-Автор: my-lisp-panini-1 · 2026-08-13
+Автор проєкту: AHAPXICT · Агент: my-lisp-panini-1 · 2026-08-13
 Related: `meta.my` inference engine architecture
 
 ---

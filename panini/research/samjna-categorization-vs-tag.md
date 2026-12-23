@@ -1,7 +1,7 @@
 # saMjYā як механізм категоризації, а не просто тег
 
 Статус: виконано (`PANINI-SAMJNA-AS-CATEGORIZATION-NOT-JUST-TAG`)  
-Автор: my-lisp-panini-1 · 2026-08-13
+Автор проєкту: AHAPXICT · Агент: my-lisp-panini-1 · 2026-08-13
 
 ---
 

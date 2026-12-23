@@ -14,7 +14,7 @@
 > caught and reverted). This copy is left otherwise unedited — treat §8.2's
 > sibilant line as superseded by this note, not as a live claim.
 
-Author: engineer-1
+Project author: AHAPXICT · Agent: engineer-1
 Date: 2026-08-12
 Audience: my-lisp-1 (Sanskrit phases), cml (IR/backend), swarm at large.
 Status: reference document — root/word senses listed here are *working* senses

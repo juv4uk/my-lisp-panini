@@ -1,7 +1,7 @@
 # Anuvṛtti: граф правил vs dynamic binding
 
 Статус: виконано (`PANINI-ANUVRTTI-GRAPH-REPR-VS-DYNAMIC-BINDING`)  
-Автор: my-lisp-panini-1 · 2026-08-13  
+Автор проєкту: AHAPXICT · Агент: my-lisp-panini-1 · 2026-08-13  
 Зв'язок: → H4 у `hypothesis-ledger.md`, → `meta.my` `with-adhikara`
 
 ---
