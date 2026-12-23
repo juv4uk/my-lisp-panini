@@ -164,3 +164,5 @@ vendored third-party material are not translated. See
 Санскритські тексти, словники, корпуси, лексикографічні ресурси й запозичені мовні дані не стають ВОЛЬНОСТЯМИ через використання в дослідженні; зберігай джерельні умови та attribution.
 
 Повні правила: [єдина політика ВОЛЬНОСТЕЙ та авторства](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
+
+Історичні машинні записи авторства та співавторства в Git зафіксовані в [реєстрі корекцій атрибуції](https://github.com/juv4uk/pravda/blob/master/docs/AUTHORSHIP-CORRECTIONS-2026-12-23.md); ці записи не визнаються людським авторством.
