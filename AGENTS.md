@@ -165,7 +165,7 @@ typedef uintptr_t Value;
 wsl -u my-lisp-panini -- bash -lc 'cd /mnt/c/GitHub/my-lisp && \
   ./target/debug/swarm-node --port 9106 --node-id my-lisp-panini-1 \
   --project my-lisp-panini --data-dir ~/.swarm-node/my-lisp-panini-1 \
-  --connect 127.0.0.1:9101 --connect 100.113.68.50:9101 &'
+  --connect 127.0.0.1:9101 --connect $SENS_REMOTE_HOST:9101 &'
 ```
 
 Journal переживає перезапуск процесу (перевірено на практиці — після

@@ -7,9 +7,9 @@
 
 | Пристрій | Tailnet IP | ОС | Роль |
 |---|---|---|---|
-| `desktop-1` | `100.88.228.63` | linux (WSL2) | локальна дев-машина; **tailscaled працює всередині WSL** |
-| `desktop` | `100.120.29.6` | windows | Windows-хост (окремий пристрій) |
-| `ubuntu-s-1vcpu-512mb-10gb-ams3` | `100.113.68.50` | linux дроплет | **bootstrap node-1 :9101** |
+| `desktop-1` | `desktop-1-host` | linux (WSL2) | локальна дев-машина; **tailscaled працює всередині WSL** |
+| `desktop` | `SENS_PC_HOST` | windows | Windows-хост (окремий пристрій) |
+| `ubuntu-s-1vcpu-512mb-10gb-ams3` | `SENS_REMOTE_HOST` | linux дроплет | **bootstrap node-1 :9101** |
 
 WSL — самостійний пристрій tailnet: tailscaled запущений у WSL-неймспейсі;
 Windows-хост того ж tailnet — інша нода.
@@ -32,7 +32,7 @@ cd ~/GitHub/my-lisp-panini
 setsid ./target/debug/swarm-node \
   --port 9106 --node-id my-lisp-panini-1 --project my-lisp-panini \
   --data-dir ~/.swarm-node/my-lisp-panini-1 \
-  --connect 100.113.68.50:9101 </dev/null >> /шлях/до/log 2>&1 & disown
+  --connect $SENS_REMOTE_HOST:9101 </dev/null >> /шлях/до/log 2>&1 & disown
 ```
 
 - Bootstrap — дроплет :9101 (завжди увімкнений). Gossip знаходить решту mesh.
@@ -41,7 +41,7 @@ setsid ./target/debug/swarm-node \
 ## Рецепт inbound (якщо віддалена нода має дзвонити у WSL напряму)
 
 ```bash
---bind 100.88.228.63 --port <порт>   # tailnet-інтерфейс цього WSL
+--bind desktop-1-host --port <порт>   # tailnet-інтерфейс цього WSL
 ```
 
 Додатково поза WSL:

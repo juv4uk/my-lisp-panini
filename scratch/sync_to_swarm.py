@@ -1,3 +1,4 @@
+import os
 import re
 import socket
 import time
@@ -5,7 +6,7 @@ import time
 def send_lisp(code):
     try:
         s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-        s.connect(('100.113.68.50', 9101))
+        s.connect((os.environ['SENS_REMOTE_HOST'], 9101))
         s.sendall(code.encode('utf-8') + b'\n')
         s.close()
         time.sleep(0.1)
