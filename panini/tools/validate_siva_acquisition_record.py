@@ -102,7 +102,8 @@ def validate(path: Path) -> list[str]:
         errors.append("artifact.sha256 must be 64 lowercase hexadecimal characters")
     if artifact.get("media_type") not in MEDIA_TYPES:
         errors.append("artifact.media_type is not permitted by v0.1")
-    if not isinstance(artifact.get("byte_count"), int) or artifact.get("byte_count", 0) <= 0:
+    byte_count = artifact.get("byte_count")
+    if isinstance(byte_count, bool) or not isinstance(byte_count, int) or byte_count <= 0:
         errors.append("artifact.byte_count must be a positive integer")
     if artifact.get("fetch_method") not in FETCH_METHODS:
         errors.append("artifact.fetch_method is not permitted by v0.1")
