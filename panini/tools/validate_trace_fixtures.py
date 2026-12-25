@@ -129,6 +129,7 @@ def validate_dependencies(path: Path, events: list[dict[str, Any]], reporter: Re
 def validate_trace(path: Path, document: dict[str, Any], reporter: Reporter) -> None:
     events_raw = document.get("events")
     if not isinstance(events_raw, list) or not events_raw:
+        reporter.error(path, "trace fixtures require a non-empty events list")
         return
     events = [mapping(event) for event in events_raw]
     if any(not event for event in events):

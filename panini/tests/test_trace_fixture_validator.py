@@ -56,4 +56,6 @@ bad_digest = BASE.replace(
     "states:\n  - {id: state:fixture:before}\n  - {id: state:sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, serialization: canonical-json-sha256-v0.1}\n",
 )
 rejects("mismatched canonical digest", bad_digest)
+rejects("empty events list", "events: []\n")
+rejects("events not a list", "events: {}\n")
 print("trace fixture validator negative fixtures: PASS")
