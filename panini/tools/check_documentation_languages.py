@@ -78,13 +78,22 @@ def main() -> int:
     root = Path(__file__).resolve().parents[2]
     incomplete: list[tuple[Path, list[str]]] = []
     out_of_order: list[Path] = []
+    unreadable: list[Path] = []
     for path in project_markdown(root):
-        missing = missing_markers(path)
+        try:
+            missing = missing_markers(path)
+            ordered = not missing and has_required_order(path)
+        except UnicodeDecodeError:
+            # Не весь Markdown — UTF-8: кажемо про файл, а не падаємо з traceback.
+            unreadable.append(path.relative_to(root))
+            continue
         if missing:
             incomplete.append((path.relative_to(root), missing))
-        elif not has_required_order(path):
+        elif not ordered:
             out_of_order.append(path.relative_to(root))
 
+    for path in unreadable:
+        print(f"UNREADABLE not-utf8 {path.as_posix()}")
     for path, missing in incomplete:
         print(f"MISSING {','.join(missing)} {path.as_posix()}")
     for path in out_of_order:
@@ -94,9 +103,10 @@ def main() -> int:
         f"markdown={len(project_markdown(root))} "
         f"complete={len(project_markdown(root)) - len(incomplete)} "
         f"incomplete={len(incomplete)} "
-        f"out_of_order={len(out_of_order)}"
+        f"out_of_order={len(out_of_order)} "
+        f"unreadable={len(unreadable)}"
     )
-    return 1 if args.strict and (incomplete or out_of_order) else 0
+    return 1 if args.strict and (incomplete or out_of_order or unreadable) else 0
 
 
 if __name__ == "__main__":
