@@ -41,6 +41,12 @@ jobs:
       - name: Run panini machine acceptance suite
         run: python3 panini/tests/run_machine_acceptance.py --runtime my-lisp-runtime/target/release/my-lisp
 
+      - name: "Проба можливостей рантайму"
+        run: python3 panini/tests/probe_my_lisp_runtime.py --runtime my-lisp-runtime/target/release/my-lisp
+
+      - name: "Негативні взірці завантажувача"
+        run: python3 panini/tests/run_loader_negative.py --runtime my-lisp-runtime/target/release/my-lisp
+
       # Pure-python prototype tests (no runtime dependency).
       - name: Derivation IR prototype tests
         run: python3 prototype/derivation_ir/test_derivation_ir.py
