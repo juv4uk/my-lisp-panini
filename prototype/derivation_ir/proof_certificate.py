@@ -12,6 +12,22 @@ from typing import Dict, Any, List
 from graph_engine import DerivationDAG, DerivationState, DerivationEvent, compute_canonical_hash
 
 
+def sexpr_string(value: str) -> str:
+    """Екранувати рядок для подвійних лапок S-виразу.
+
+    Без цього лапка або новий рядок у поверхневій формі чи в тексті сутри
+    закінчують рядок раніше, і решта сертифіката стає структурою, якої там
+    не мало бути.
+    """
+    return (
+        value.replace("\\", "\\\\")
+        .replace('"', '\\"')
+        .replace("\n", "\\n")
+        .replace("\r", "\\r")
+        .replace("\t", "\\t")
+    )
+
+
 class ProofCertificateGenerator:
     """Generates verifiable derivation proof certificates."""
 
@@ -46,15 +62,19 @@ class ProofCertificateGenerator:
             ";; Proof-Carrying Derivation Certificate in My Lisp (.my)",
             f"(derivation-proof (id {dag.derivation_id})",
             f"  (status {dag.events[-1].payload.get('outcome', 'unknown')})",
-            f"  (surface-form \"{dag.states[-1].surface_form}\")",
+            f"  (surface-form \"{sexpr_string(dag.states[-1].surface_form)}\")",
             "  (states"
         ]
         for st in dag.states:
-            lines.append(f"    (state (id {st.state_id}) (hash \"{st.canonical_hash}\") (surface \"{st.surface_form}\"))")
+            lines.append(
+                f"    (state (id {st.state_id}) (hash \"{sexpr_string(st.canonical_hash)}\") (surface \"{sexpr_string(st.surface_form)}\"))"
+            )
         lines.append("  )")
         lines.append("  (rules")
         for r in dag.rules_applied:
-            lines.append(f"    (rule (sutra \"{r.sutra_id}\") (type {r.classification.name}) (slp1 \"{r.sutra_text_slp1}\"))")
+            lines.append(
+                f"    (rule (sutra \"{sexpr_string(r.sutra_id)}\") (type {r.classification.name}) (slp1 \"{sexpr_string(r.sutra_text_slp1)}\"))"
+            )
         lines.append("  )")
         lines.append("  (events")
         for ev in dag.events:

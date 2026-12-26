@@ -133,5 +133,35 @@ class TestCanonicalDerivationsAndCertificates(unittest.TestCase):
         self.assertIn("(surface-form \"dadAti\")", sexpr)
 
 
+
+class TestSexprEscaping(unittest.TestCase):
+    """Лапка й новий рядок у даних не мають ламати S-вираз сертифіката."""
+
+    def test_sexpr_escapes_quote_backslash_and_newline(self):
+        from types import SimpleNamespace
+
+        evil = 'rāma" (inject (x 1)) "'
+        dag = SimpleNamespace(
+            derivation_id="d1",
+            states=[SimpleNamespace(state_id="s1", canonical_hash="abc", surface_form=evil)],
+            rules_applied=[
+                SimpleNamespace(
+                    sutra_id="1.1.1",
+                    sutra_text_slp1='a"b\n(c)',
+                    classification=SimpleNamespace(name="SIDDHA"),
+                )
+            ],
+            events=[
+                SimpleNamespace(
+                    event_id="e1", kind="apply", depends_on=["e0"], payload={"outcome": "success"}
+                )
+            ],
+        )
+
+        sexpr = ProofCertificateGenerator.to_sexpr_str(dag)
+
+        self.assertIn('(surface-form "rāma\\" (inject (x 1)) \\"")', sexpr)
+        self.assertIn('(slp1 "a\\"b\\n(c)")', sexpr)
+
 if __name__ == "__main__":
     unittest.main()
