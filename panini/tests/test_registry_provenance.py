@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -26,7 +27,7 @@ def rejects(name: str, record: str, strict: bool = False) -> None:
     root = fixture_root()
     try:
         (root / "registry" / "karaka" / "case.yaml").write_text(record, encoding="utf-8")
-        args = ["python3", str(VALIDATOR), "--root", str(root)]
+        args = [sys.executable, str(VALIDATOR), "--root", str(root)]
         if strict:
             args.append("--strict-provenance")
         result = subprocess.run(args, text=True, capture_output=True, check=False)

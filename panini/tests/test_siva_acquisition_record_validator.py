@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -50,7 +51,7 @@ def run(document: str, expected: int) -> None:
     try:
         record = root / "record.yaml"
         record.write_text(document, encoding="utf-8")
-        result = subprocess.run(["python3", str(VALIDATOR), str(record)], text=True, capture_output=True, check=False)
+        result = subprocess.run([sys.executable, str(VALIDATOR), str(record)], text=True, capture_output=True, check=False)
         if result.returncode != expected:
             raise AssertionError(result.stdout + result.stderr)
     finally:

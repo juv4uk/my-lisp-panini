@@ -6,6 +6,7 @@ from __future__ import annotations
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -29,7 +30,7 @@ def scan(files: dict[str, bytes]) -> subprocess.CompletedProcess[str]:
             path = root / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
-        return subprocess.run(["python3", str(tool)], text=True, capture_output=True, check=False)
+        return subprocess.run([sys.executable, str(tool)], text=True, capture_output=True, check=False)
     finally:
         shutil.rmtree(root)
 

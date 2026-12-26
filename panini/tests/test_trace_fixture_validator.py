@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -40,7 +41,7 @@ def rejects(name: str, document: str) -> None:
     root = Path(tempfile.mkdtemp())
     try:
         (root / "case.yaml").write_text(document, encoding="utf-8")
-        result = subprocess.run(["python3", str(VALIDATOR), "--root", str(root)], text=True, capture_output=True, check=False)
+        result = subprocess.run([sys.executable, str(VALIDATOR), "--root", str(root)], text=True, capture_output=True, check=False)
         if result.returncode == 0:
             raise AssertionError(f"{name}: validator unexpectedly accepted invalid fixture")
     finally:

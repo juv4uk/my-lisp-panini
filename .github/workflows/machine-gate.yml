@@ -63,6 +63,9 @@ jobs:
       - name: Сканер мов документації
         run: python3 panini/tools/check_documentation_languages.py
 
+      - name: Проби не залежать від python3 у PATH
+        run: python3 panini/tests/test_proby_bez_python3.py
+
   machine-acceptance-current-sens:
     name: INFORMATIONAL (expected red until panini/machine is ported to SENS) - suite on current SENS main
     runs-on: ubuntu-latest
