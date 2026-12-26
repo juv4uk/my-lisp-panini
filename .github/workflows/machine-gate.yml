@@ -66,6 +66,15 @@ jobs:
       - name: Проби не залежать від python3 у PATH
         run: python3 panini/tests/test_proby_bez_python3.py
 
+      - name: "Проби дієвідміни: laṭ ātmanepada"
+        run: python3 panini/tests/atma_verify.py
+
+      - name: "Проби дієвідміни: liṅ"
+        run: python3 panini/tests/lin_verify.py
+
+      - name: "Проби дієвідміни: lṛṭ"
+        run: python3 panini/tests/lrt_verify.py
+
   machine-acceptance-current-sens:
     name: INFORMATIONAL (expected red until panini/machine is ported to SENS) - suite on current SENS main
     runs-on: ubuntu-latest

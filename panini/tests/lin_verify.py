@@ -240,3 +240,6 @@ for dhatu, cls, ting, expected in lin_tests:
     print(f"  {''.join(dhatu):6s} cl{cls:2d} {person:4s} expect={expected:12s} got={got:12s} {match}")
 
 print(f"\nliṅ: {p}/{len(lin_tests)} ({100*p/len(lin_tests):.0f}%)")
+
+if p != len(lin_tests):
+    raise SystemExit(1)

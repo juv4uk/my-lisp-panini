@@ -361,3 +361,6 @@ for dhatu, cls, ting, expected in atma_tests:
     print(f"  {''.join(dhatu):6s} cl{cls:2d} {person:4s} expect={expected:12s} got={got:12s} {match}")
 
 print(f"\nlaṭ ātmanepada: {p}/{len(atma_tests)} ({100*p/len(atma_tests):.0f}%)")
+
+if p != len(atma_tests):
+    raise SystemExit(1)
