@@ -98,10 +98,12 @@ def main() -> int:
         print(f"MISSING {','.join(missing)} {path.as_posix()}")
     for path in out_of_order:
         print(f"ORDER expected=English>Ukrainian>German {path.as_posix()}")
+    total = len(project_markdown(root))
     print(
         "SUMMARY "
-        f"markdown={len(project_markdown(root))} "
-        f"complete={len(project_markdown(root)) - len(incomplete)} "
+        f"markdown={total} "
+        # Файл, який не прочитано як UTF-8, не може вважатися повним.
+        f"complete={total - len(incomplete) - len(unreadable)} "
         f"incomplete={len(incomplete)} "
         f"out_of_order={len(out_of_order)} "
         f"unreadable={len(unreadable)}"

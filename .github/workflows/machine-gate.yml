@@ -51,6 +51,18 @@ jobs:
             python3 panini/tests/test_registry_provenance.py || \
             echo "no provenance validator in this tree — skipped"
 
+      - name: Проби валідатора трасування
+        run: python3 panini/tests/test_trace_fixture_validator.py
+
+      - name: Проби валідатора запису придбання
+        run: python3 panini/tests/test_siva_acquisition_record_validator.py
+
+      - name: "Проба читача мов документації: битий UTF-8"
+        run: python3 panini/tests/test_documentation_languages.py
+
+      - name: Сканер мов документації
+        run: python3 panini/tools/check_documentation_languages.py
+
   machine-acceptance-current-sens:
     name: INFORMATIONAL (expected red until panini/machine is ported to SENS) - suite on current SENS main
     runs-on: ubuntu-latest
