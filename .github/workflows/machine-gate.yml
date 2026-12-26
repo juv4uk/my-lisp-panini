@@ -81,6 +81,9 @@ jobs:
       - name: "Проби дієвідміни: lṛṭ"
         run: python3 panini/tests/lrt_verify.py
 
+      - name: Проби не валяться на консолі Windows (cp1251)
+        run: python3 panini/tests/test_windows_console.py
+
   machine-acceptance-current-sens:
     name: INFORMATIONAL (expected red until panini/machine is ported to SENS) - suite on current SENS main
     runs-on: ubuntu-latest

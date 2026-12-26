@@ -29,6 +29,15 @@ Sūtra for iṭ: 7.2.35 (ārdhadhātukasyeḍ valādeḥ)
   - 7.2.61: after vowel, sya doesn't get iṭ if tāsI never gets iṭ
 """
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from console_utf8 import utf8_console  # noqa: E402
+
+utf8_console()
+
+
 GUNA_MAP = {
     'a': 'a', 'A': 'A',
     'i': 'e', 'I': 'e',

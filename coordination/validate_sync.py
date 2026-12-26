@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """
+
+
 validate_sync.py — Check coordination consistency between shiva-sutras and my-lisp-panini.
 
 Validates:
@@ -17,6 +19,15 @@ Usage:
   python validate_sync.py --token <GITHUB_TOKEN>
   python validate_sync.py --token <GITHUB_TOKEN> --report json
 """
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from console_utf8 import utf8_console  # noqa: E402
+
+utf8_console()
+
 
 import argparse
 import json

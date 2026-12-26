@@ -1,6 +1,15 @@
 #!/usr/bin/env python3
 """Ātmanepada (middle voice) verification for laṭ."""
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from console_utf8 import utf8_console  # noqa: E402
+
+utf8_console()
+
+
 vowels = set('aiufxoEORAeIU')
 ik_vowels = set('iIuUfFxX')
 
